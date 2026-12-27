@@ -1,9 +1,7 @@
-# Anish Kuchipudi — Résumé
+# Anish Kuchipudi — VLSI Design & Embedded Systems
 
-[Download the PDF](anish-kuchipudi.pdf) · [View the LaTeX source](anish-kuchipudi.tex) · [Visit my portfolio](https://anish-kuchipudi-portfolio.vercel.app/)
+[Download my résumé](anish-kuchipudi.pdf) · [Visit my portfolio](https://anish-kuchipudi-portfolio.vercel.app/)
 
-[![Preview of Anish Kuchipudi’s one-page résumé, updated December 17](resume-preview.png)](anish-kuchipudi.pdf)
+[![Preview of Anish Kuchipudi’s VLSI résumé](resume-preview.png)](anish-kuchipudi.pdf)
 
-## Build from LaTeX
-
-Run `pdflatex -halt-on-error anish-kuchipudi.tex` with TeX Live or MiKTeX.
+The [LaTeX source](anish-kuchipudi.tex) is for the earlier December 17, 2026 version.
