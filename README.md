@@ -1,7 +1,7 @@
 # Anish Kuchipudi — VLSI Design & Embedded Systems
 
-[Download my résumé](anish-kuchipudi.pdf) · [Visit my portfolio](https://anish-kuchipudi-portfolio.vercel.app/)
+[Download my Resume](anish-kuchipudi.pdf) · [Visit my portfolio](https://anish-kuchipudi-portfolio.vercel.app/)
 
-[![Preview of Anish Kuchipudi’s VLSI résumé](resume-preview.png)](anish-kuchipudi.pdf)
+[![Preview of Anish Kuchipudi’s VLSI Resume](resume-preview.png)](anish-kuchipudi.pdf)
 
 The [LaTeX source](anish-kuchipudi.tex) is for the earlier December 17, 2026 version.
